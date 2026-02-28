@@ -9,4 +9,8 @@ public class NumberUtils {
         bd = bd.setScale(1, RoundingMode.HALF_UP);
         return bd.doubleValue();
     }
+
+    public static boolean tenPointScoreValidation(Double score) {
+        return score >= 0.0 && score <= 10.0;
+    }
 }
